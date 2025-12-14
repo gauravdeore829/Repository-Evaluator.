@@ -1,0 +1,18 @@
+[00:00:10.841] Server  LOG     
+[00:00:10.841] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:10.842] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:10.842] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:10.843] Server  LOG     
+[00:00:10.843] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:10.843] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:10.843] Server  LOG     
+[00:00:10.994] Server  LOG      ✓ Ready in 10.7s
+[00:00:14.039] Server  LOG      ○ Compiling / ...
+[00:00:17.087] Server  WARN     ⚠ Cross origin request detected from 10.216.6.21 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:17.113] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:39.651] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:39.651] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:39.651] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://10.216.6.21:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://10.216.6.21:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765700920507}
